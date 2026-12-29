@@ -8,7 +8,6 @@ The point of this project is not the chatbot. It is the **measurement**: I built
 
 ## How it works
 
-![RAG architecture](docs/rag_architecture.png)
 
 | Stage | What I used |
 |---|---|
