@@ -4,8 +4,7 @@ A question-answering assistant over my Operating Systems lecture slides. You ask
 
 The point of this project is not the chatbot. It is the **measurement**: I built a test set, compared four retrieval setups, and checked the generated answers by hand.
 
-<!-- TODO: add a screenshot or a 60-90 second demo link here -->
-**Demo:** _add link or screenshot_
+
 
 ## How it works
 
